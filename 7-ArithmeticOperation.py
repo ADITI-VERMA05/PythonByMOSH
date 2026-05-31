@@ -1,0 +1,25 @@
+a=100
+A=100
+b=3
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a**b)
+print(a%b)
+print(a//b)
+# ASSIGNMENT OPERATORS
+#a=a+b
+a+=b
+print(a)
+#A=A-b
+A-=b
+print(A)
+a=100
+#a=a*b
+a*=b
+print(a)
+A=100
+#A=A/b
+A/=b
+print(A)

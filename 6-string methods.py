@@ -1,0 +1,12 @@
+course="python for beginners"
+print(len(course))
+print(course.upper())
+print(course.lower())
+print(course.title())
+print(course.find("b"))
+print(course.find("O"))
+print(course.find("beginners"))
+print(course.replace("beginners",'absolute beginners'))
+print(course.replace("p",'j'))
+print('Python' in course)
+print('python' in course)

@@ -1,0 +1,11 @@
+num = int(input("Enter a number: "))
+n0 = 0
+n1 = 1
+sum = 0
+i = 0
+while i <= num:
+    print(sum, end=" ")
+    n0 = n1
+    n1 = sum
+    sum = n0 + n1
+    i += 1
